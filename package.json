@@ -1,0 +1,21 @@
+{
+  "name": "akij_air",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:oneway": "playwright test tests/ticket.spec.ts",
+    "test:roundtrip": "playwright test tests/round_trip_dac_ist.spec.ts",
+    "test:all": "playwright test tests/",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "playwright-smart-reporter": "^1.5.0"
+  }
+}

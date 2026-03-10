@@ -1,0 +1,200 @@
+{
+  "runs": [],
+  "tests": {
+    "[chromium] profile.spec.ts::Search for Dhaka to Coxs Bazar flight ticket": [
+      {
+        "passed": false,
+        "duration": 72345,
+        "timestamp": "2026-03-05T04:38:22.038Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 72605,
+        "timestamp": "2026-03-05T04:41:56.924Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 70214,
+        "timestamp": "2026-03-05T04:45:52.440Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 78455,
+        "timestamp": "2026-03-05T04:48:40.893Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 74630,
+        "timestamp": "2026-03-05T04:56:14.190Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 115399,
+        "timestamp": "2026-03-05T07:45:42.899Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 116285,
+        "timestamp": "2026-03-05T07:49:29.207Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 116434,
+        "timestamp": "2026-03-05T07:54:52.119Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 119835,
+        "timestamp": "2026-03-05T08:00:11.866Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 107908,
+        "timestamp": "2026-03-10T04:28:03.032Z",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1772685426810",
+      "timestamp": "2026-03-05T04:37:06.810Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 75228,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1772685641538",
+      "timestamp": "2026-03-05T04:40:41.538Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 75386,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1772685879342",
+      "timestamp": "2026-03-05T04:44:39.342Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 73098,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1772686040770",
+      "timestamp": "2026-03-05T04:47:20.770Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 80122,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1772686497810",
+      "timestamp": "2026-03-05T04:54:57.810Z",
+      "total": 1,
+      "passed": 1,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 76379,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1772696618256",
+      "timestamp": "2026-03-05T07:43:38.256Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 124618,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1772696842522",
+      "timestamp": "2026-03-05T07:47:22.522Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 126684,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1772697168115",
+      "timestamp": "2026-03-05T07:52:48.115Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 124002,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1772697481108",
+      "timestamp": "2026-03-05T07:58:01.108Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 130757,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1773116771086",
+      "timestamp": "2026-03-10T04:26:11.086Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 111938,
+      "passRate": 0
+    }
+  ],
+  "runFiles": {}
+}
