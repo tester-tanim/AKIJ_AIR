@@ -9,30 +9,83 @@ test('Search for Dhaka to Coxs Bazar flight ticket', async ({ page }) => {
   await page.goto('https://air.ibos.io/');
   
   // Click on Sign in button
+  //await page.getByRole('button', { name: 'Sign in' }).click();
+  
+  try {
+  await expect(page.getByRole('button', { name: 'Sign in' })).toBeVisible();
   await page.getByRole('button', { name: 'Sign in' }).click();
+} catch (error) {
+  // console.error("button not found");
+  throw new Error('Sign in button not visible');
+}
   
   // Wait for the iframe to load and click Google sign in button
   await page.waitForTimeout(1000);
   
   // Fill in email
+  // await page.locator("//input[@type='email']").press('Enter');
+  // await page.locator("//input[@type='email']").fill('ishtiaque@ibos.io');
+  ////////////////////////////////////////////////////////////1
+  try {
+  await expect(page.locator("//input[@type='email']")).toBeVisible();
+  await expect(page.locator("//input[@type='email']")).toBeEditable();
+
   await page.locator("//input[@type='email']").press('Enter');
   await page.locator("//input[@type='email']").fill('ishtiaque@ibos.io');
-  
+
+  console.log("Email field interaction successful");
+
+} catch (error) {
+  throw new Error("Email input field is not visible or not editable");
+}
+////////////////////////////////////////////////////////////////////////////1
+////////////////////////////////////////////////////////////////////////////2
   // Fill in password
+  // await page.locator("//input[@type='password']").press('Enter');
+  // await page.locator("//input[@type='password']").fill('Test123456@');
+
+  try{
+  await expect(page.locator("//input[@type='password']")).toBeVisible();
+  await expect(page.locator("//input[@type='password']")).toBeEditable();
   await page.locator("//input[@type='password']").press('Enter');
   await page.locator("//input[@type='password']").fill('Test123456@');
 
-  await page.locator("//button[text()='Sign In']").click();
+  console.log("Password field interaction successful");
+  }
+  catch(error){
+    throw new Error("Password input field is not visible or not editable");
+  }
+/////////////////////////////////////////////////////////////////////////////2
 
+/////////////////////////////////////////////////////////////////////////////3
+  // await page.locator("//button[text()='Sign In']").click();
+  try{
+  await expect(page.locator("//button[text()='Sign In']")).toBeVisible();
+  await page.locator("//button[text()='Sign In']").click();
+  console.log("Sign In button interaction successful"); 
+  }
+  catch(error){
+    throw new Error("Sign In button is not visible");
+  }
+/////////////////////////////////////////////////////////////////////////////3
   // Wait for redirection or consent page
   await page.waitForTimeout(2000);
   
   //profile button click
   await page.locator("//button[@data-slot='dropdown-menu-trigger'][@aria-haspopup='menu']").click();
+
   await page.waitForTimeout(2000);
   
   //Manage Profile click
+  //await page.locator("//div[text()=' Manage Profile']").click();
+  try{
+  await expect(page.locator("//div[text()=' Manage Profile']")).toBeVisible();
   await page.locator("//div[text()=' Manage Profile']").click();
+  console.log("Manage Profile option is visible in dropdown");
+  }
+  catch(error){
+    throw new Error("Manage Profile option is not visible in dropdown");
+  }
   await page.waitForTimeout(2000);
   await page.locator("//button[text()=' Update Profile']").scrollIntoViewIfNeeded();
   

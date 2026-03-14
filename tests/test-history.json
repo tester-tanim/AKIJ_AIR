@@ -4,55 +4,6 @@
     "[chromium] profile.spec.ts::Search for Dhaka to Coxs Bazar flight ticket": [
       {
         "passed": false,
-        "duration": 72345,
-        "timestamp": "2026-03-05T04:38:22.038Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": false,
-        "duration": 72605,
-        "timestamp": "2026-03-05T04:41:56.924Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": false,
-        "duration": 70214,
-        "timestamp": "2026-03-05T04:45:52.440Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": true,
-        "duration": 78455,
-        "timestamp": "2026-03-05T04:48:40.893Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": true,
-        "duration": 74630,
-        "timestamp": "2026-03-05T04:56:14.190Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": false,
-        "duration": 115399,
-        "timestamp": "2026-03-05T07:45:42.899Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": false,
-        "duration": 116285,
-        "timestamp": "2026-03-05T07:49:29.207Z",
-        "skipped": false,
-        "retry": 0
-      },
-      {
-        "passed": false,
         "duration": 116434,
         "timestamp": "2026-03-05T07:54:52.119Z",
         "skipped": false,
@@ -71,128 +22,249 @@
         "timestamp": "2026-03-10T04:28:03.032Z",
         "skipped": false,
         "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 81473,
+        "timestamp": "2026-03-14T09:49:49.359Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 13255,
+        "timestamp": "2026-03-14T10:04:50.629Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 13990,
+        "timestamp": "2026-03-14T10:10:49.088Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 14345,
+        "timestamp": "2026-03-14T10:14:31.782Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 75785,
+        "timestamp": "2026-03-14T16:42:23.183Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 76942,
+        "timestamp": "2026-03-14T18:11:56.992Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 75005,
+        "timestamp": "2026-03-14T18:21:57.278Z",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] multicity.spec.ts::Search for Dhaka to Coxs Bazar flight ticket": [
+      {
+        "passed": false,
+        "duration": 775532,
+        "timestamp": "2026-03-14T18:54:33.319Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 282351,
+        "timestamp": "2026-03-14T19:20:33.199Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 188762,
+        "timestamp": "2026-03-14T19:25:49.957Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 55367,
+        "timestamp": "2026-03-14T19:27:06.095Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 678603,
+        "timestamp": "2026-03-14T20:16:35.749Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 89093,
+        "timestamp": "2026-03-14T20:24:01.603Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 61597,
+        "timestamp": "2026-03-14T20:34:48.950Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 57271,
+        "timestamp": "2026-03-14T20:36:51.564Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 371103,
+        "timestamp": "2026-03-14T20:43:17.883Z",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": false,
+        "duration": 116303,
+        "timestamp": "2026-03-14T20:45:22.657Z",
+        "skipped": false,
+        "retry": 0
       }
     ]
   },
   "summaries": [
     {
-      "runId": "run-1772685426810",
-      "timestamp": "2026-03-05T04:37:06.810Z",
-      "total": 1,
+      "runId": "run-1773518163533",
+      "timestamp": "2026-03-14T19:56:03.533Z",
+      "total": 0,
       "passed": 0,
-      "failed": 1,
-      "skipped": 0,
-      "flaky": 0,
-      "slow": 0,
-      "duration": 75228,
-      "passRate": 0
-    },
-    {
-      "runId": "run-1772685641538",
-      "timestamp": "2026-03-05T04:40:41.538Z",
-      "total": 1,
-      "passed": 0,
-      "failed": 1,
-      "skipped": 0,
-      "flaky": 0,
-      "slow": 0,
-      "duration": 75386,
-      "passRate": 0
-    },
-    {
-      "runId": "run-1772685879342",
-      "timestamp": "2026-03-05T04:44:39.342Z",
-      "total": 1,
-      "passed": 0,
-      "failed": 1,
-      "skipped": 0,
-      "flaky": 0,
-      "slow": 0,
-      "duration": 73098,
-      "passRate": 0
-    },
-    {
-      "runId": "run-1772686040770",
-      "timestamp": "2026-03-05T04:47:20.770Z",
-      "total": 1,
-      "passed": 1,
       "failed": 0,
       "skipped": 0,
       "flaky": 0,
       "slow": 0,
-      "duration": 80122,
-      "passRate": 100
+      "duration": 58625,
+      "passRate": 0
     },
     {
-      "runId": "run-1772686497810",
-      "timestamp": "2026-03-05T04:54:57.810Z",
-      "total": 1,
-      "passed": 1,
+      "runId": "run-1773518226209",
+      "timestamp": "2026-03-14T19:57:06.209Z",
+      "total": 0,
+      "passed": 0,
       "failed": 0,
       "skipped": 0,
       "flaky": 0,
       "slow": 0,
-      "duration": 76379,
-      "passRate": 100
-    },
-    {
-      "runId": "run-1772696618256",
-      "timestamp": "2026-03-05T07:43:38.256Z",
-      "total": 1,
-      "passed": 0,
-      "failed": 1,
-      "skipped": 0,
-      "flaky": 0,
-      "slow": 1,
-      "duration": 124618,
+      "duration": 482897,
       "passRate": 0
     },
     {
-      "runId": "run-1772696842522",
-      "timestamp": "2026-03-05T07:47:22.522Z",
+      "runId": "run-1773518713619",
+      "timestamp": "2026-03-14T20:05:13.619Z",
       "total": 1,
       "passed": 0,
-      "failed": 1,
+      "failed": 0,
       "skipped": 0,
       "flaky": 0,
       "slow": 1,
-      "duration": 126684,
+      "duration": 682130,
       "passRate": 0
     },
     {
-      "runId": "run-1772697168115",
-      "timestamp": "2026-03-05T07:52:48.115Z",
-      "total": 1,
+      "runId": "run-1773519400344",
+      "timestamp": "2026-03-14T20:16:40.344Z",
+      "total": 0,
       "passed": 0,
-      "failed": 1,
+      "failed": 0,
       "skipped": 0,
       "flaky": 0,
-      "slow": 1,
-      "duration": 124002,
+      "slow": 0,
+      "duration": 207934,
       "passRate": 0
     },
     {
-      "runId": "run-1772697481108",
-      "timestamp": "2026-03-05T07:58:01.108Z",
-      "total": 1,
+      "runId": "run-1773519613870",
+      "timestamp": "2026-03-14T20:20:13.870Z",
+      "total": 0,
       "passed": 0,
-      "failed": 1,
+      "failed": 0,
       "skipped": 0,
       "flaky": 0,
-      "slow": 1,
-      "duration": 130757,
+      "slow": 0,
+      "duration": 123778,
       "passRate": 0
     },
     {
-      "runId": "run-1773116771086",
-      "timestamp": "2026-03-10T04:26:11.086Z",
+      "runId": "run-1773519747371",
+      "timestamp": "2026-03-14T20:22:27.371Z",
       "total": 1,
       "passed": 0,
       "failed": 1,
       "skipped": 0,
       "flaky": 0,
       "slow": 0,
-      "duration": 111938,
+      "duration": 94231,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1773520422054",
+      "timestamp": "2026-03-14T20:33:42.054Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 66895,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1773520549457",
+      "timestamp": "2026-03-14T20:35:49.457Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 62106,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1773520618062",
+      "timestamp": "2026-03-14T20:36:58.062Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 1,
+      "duration": 379819,
+      "passRate": 0
+    },
+    {
+      "runId": "run-1773520998667",
+      "timestamp": "2026-03-14T20:43:18.667Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 123993,
       "passRate": 0
     }
   ],
